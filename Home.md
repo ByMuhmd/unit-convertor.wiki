@@ -65,4 +65,4 @@ Absolutely! The tool is designed to be easily extendable.
 
 ## License
 
-This project is licensed under the [Insert License Here, e.g., MIT License]. For more details, please refer to the LICENSE file in the repository.
+This project is licensed under the** MIT License**. For more details, please refer to the LICENSE file in the repository.
